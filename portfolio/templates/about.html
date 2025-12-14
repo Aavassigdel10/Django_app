@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<!-- <div class="h-px w-full bg-slate-900 my-10"> -->
+
+        <!-- 2. About Section - ADDED scroll-mt-24 -->
+       <section id="about" class="pt-16 pb-0 scroll-mt-16">
+
+            <h2 class="text-4xl font-bold text-center text-primary mb-12">About Me</h2>
+            <div class="bg-dark-card p-8 md:p-12 rounded-xl shadow-2xl border border-slate-700">
+                
+                <!-- TOP SECTION: A Little About Aavas (Combined Philosophy/Introduction) -->
+                <div class="mb-10 pb-6 border-b border-slate-700">
+                    <h3 class="text-3xl font-bold mb-4 text-secondary text-center">My Journey & Philosophy</h3>
+                    <div class="max-w-4xl mx-auto text-center">
+                        <p class="text-slate-300 leading-relaxed text-lg mb-4">
+                           Hello! My name is Aavas Sigdel, and I am a CSIT student currently in my 6th semester. I have a strong interest in web development, where I enjoy building functional and user-friendly websites. I have experience working with modern web technologies and frameworks, and I am always eager to learn new skills and improve my development knowledge. My goal is to grow as a professional web developer and create meaningful digital solutions through clean code and good design.
+                        </p>
+                        <p class="text-slate-300 leading-relaxed text-lg">
+                           
+                    </div>
+                </div>
+
+                <!-- BOTTOM SECTION: My Skills Toolkit (Grid-based Badges) -->
+                <div>
+                    <h3 class="text-3xl font-bold mb-6 text-secondary text-center">My Skills Toolkit</h3>
+                    
+                    <!-- Skills Grid (Responsive 2x2, 3x2, or 4x2) -->
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-2 max-w-5xl mx-auto">
+                        
+                        <!-- Skill Badge 1 -->
+                        <div class="p-4 bg-slate-700 rounded-lg text-center shadow-lg hover:bg-primary/30 transform hover:scale-[1.05] transition duration-300 cursor-default">
+                            <p class="font-bold text-lg text-primary">Web Development</p>
+                            <span class="text-sm text-slate-400">HTML5, CSS, JavaScript</span>
+                        </div>
+
+                        <!-- Skill Badge 2 -->
+                        <div class="p-4 bg-slate-700 rounded-lg text-center shadow-lg hover:bg-primary/30 transform hover:scale-[1.05] transition duration-300 cursor-default">
+                            <p class="font-bold text-lg text-primary">Programming language</p>
+                            <span class="text-sm text-slate-400">C,C++,Python </span>
+                        </div>
+
+                        <!-- Skill Badge 3 -->
+                        <div class="p-4 bg-slate-700 rounded-lg text-center shadow-lg hover:bg-primary/30 transform hover:scale-[1.05] transition duration-300 cursor-default">
+                            <p class="font-bold text-lg text-primary">Backend development</p>
+                            <span class="text-sm text-slate-400">Django</span>
+                        </div>
+
+                        <!-- Skill Badge 4 -->
+                        <div class="p-4 bg-slate-700 rounded-lg text-center shadow-lg hover:bg-primary/30 transform hover:scale-[1.05] transition duration-300 cursor-default">
+                            <p class="font-bold text-lg text-primary">Graphics</p>
+                            <span class="text-sm text-slate-400">Graphic Design & Video editing </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+{% endblock %}

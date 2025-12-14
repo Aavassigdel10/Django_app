@@ -1,0 +1,40 @@
+<body class="bg-dark-bg text-text-light font-sans">
+
+    <!-- Header and Navigation -->
+    <header class="sticky top-0 z-50 bg-dark-bg/95 backdrop-blur-sm shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo/Name -->
+                <a href="#home" class="text-2xl font-bold tracking-tight text-primary hover:text-secondary transition duration-300">AAVAS.</a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="{% url 'home' %}" class="nav-item text-lg font-medium transition duration-300">Home</a>
+                    <a href="{% url 'about' %}" class="nav-item text-lg font-medium transition duration-300">About</a>
+                    <a href="{% url 'gallery' %}" class="nav-item text-lg font-medium transition duration-300">Gallery</a>
+                    <a href="{% url 'project' %}" class="nav-item text-lg font-medium transition duration-300">Project</a>
+                    <a href="{% url 'contact' %}" class="nav-item text-lg font-medium transition duration-300">Contact</a>
+                </nav>
+
+                <!-- Mobile Menu Button (Hamburger) -->
+                <button id="menu-button" class="md:hidden text-text-light hover:text-primary focus:outline-none p-2 rounded-md">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Collapsed) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-dark-bg pb-4">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 flex flex-col items-center">
+                <a href="{% url 'home' %}" class="nav-item block px-3 py-2 text-base font-medium transition duration-300 w-full text-center hover:bg-dark-card rounded-lg">Home</a>
+                <a href="{% url 'about' %}" class="nav-item block px-3 py-2 text-base font-medium transition duration-300 w-full text-center hover:bg-dark-card rounded-lg">About</a>
+                <a href="{% url 'gallery' %}" class="nav-item block px-3 py-2 text-base font-medium transition duration-300 w-full text-center hover:bg-dark-card rounded-lg">Gallery</a>
+                <a href="{% url 'project' %}" class="nav-item block px-3 py-2 text-base font-medium transition duration-300 w-full text-center hover:bg-dark-card rounded-lg">Project</a>
+                <a href="{% url 'contact' %}" class="nav-item block px-3 py-2 text-base font-medium transition duration-300 w-full text-center hover:bg-dark-card rounded-lg">Contact</a>
+            </div>
+        </div>
+    </header>
+
+  

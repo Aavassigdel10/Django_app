@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Portfolio{% endblock %}
+
+
+  <!-- Font Awesome for social media icons -->
+ 
+
+
+{% block content %}
+
+<main class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+
+        <!-- 1. Home Section (Hero) - ADDED scroll-mt-24 -->
+        <section id="home" class="min-h-[calc(100vh-80px)] flex items-center justify-center pt-8 md:pt-0 scroll-mt-24">
+            <div class="flex flex-col md:flex-row items-center justify-between w-full gap-12">
+                
+                <!-- Text Content -->
+                <div class="md:w-1/2 text-center md:text-left order-2 md:order-1">
+                    <p class="text-xl text-primary mb-2 tracking-widest uppercase font-semibold">Hello, I'm</p>
+                    <h1 class="text-6xl sm:text-7xl lg:text-8xl font-extrabold text-text-light leading-tight mb-4">
+                        AAVAS
+                    </h1>
+                    <p class="text-2xl sm:text-3xl text-secondary font-light mb-6">
+                        A Digital Creator & Design Enthusiast
+                    </p>
+                    <p class="text-lg text-slate-400 max-w-lg mx-auto md:mx-0 mb-8">
+                        Crafting intuitive experiences and impactful visuals. Explore my journey and projects below.
+                    </p>
+                    
+                    <!-- CTA and Social Links (Updated to combine into one flexible container) -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-6">
+                        <a href="#contact" class="inline-block px-8 py-3 bg-primary text-white font-bold text-lg rounded-full shadow-lg hover:bg-primary/90 transform hover:scale-105 transition duration-300 ease-in-out">
+                            Get In Touch
+                        </a>
+
+                        <!-- Social Links Section -->
+                        <div class="flex space-x-4 text-slate-400">
+                            <!-- GitHub Icon -->
+                            <a href="https://github.com/Aavassigdel10" target="_blank" aria-label="GitHub Profile" class="hover:text-secondary transform hover:scale-110 transition duration-300">
+                                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.417 2.865 8.176 6.843 9.537.499.09.679-.217.679-.481 0-.237-.01-1.017-.014-1.847-2.791.605-3.369-1.21-3.369-1.21-.454-1.151-1.11-1.463-1.11-1.463-.905-.607.06-.596.06-.596 1.002.07 1.529 1.03 1.529 1.03.892 1.529 2.341 1.089 2.91.83.091-.64.351-1.089.635-1.333-2.22-.253-4.555-1.116-4.555-4.945 0-1.092.39-1.983 1.029-2.675-.103-.253-.446-1.266.098-2.638 0 0 .84-.268 2.75 1.022A9.97 9.97 0 0112 5.405c.85.006 1.706.101 2.527.291 1.908-1.29 2.748-1.022 2.748-1.022.546 1.372.202 2.385.1 2.638.639.692 1.028 1.583 1.028 2.675 0 3.832-2.338 4.68-4.562 4.935.359.366.678.109.678.872 0 1.32-.012 2.385-.012 2.72 0 .265.178.577.687.478C21.133 20.218 24 16.46 24 12.017 24 6.484 19.522 2 12 2z" clip-rule="evenodd" /></svg>
+                            </a>
+                            <!-- LinkedIn Icon -->
+                            <a href="https://www.linkedin.com/in/aavassigdel/" target="_blank" aria-label="LinkedIn Profile" class="hover:text-secondary transform hover:scale-110 transition duration-300">
+                                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.529-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.772 7 2.476v6.759z" /></svg>
+                            </a>
+                            <!-- Twitter Icon -->
+                            <a href="https://x.com/AavasSigdel10" target="_blank" aria-label="Twitter Profile" class="hover:text-secondary transform hover:scale-110 transition duration-300">
+                                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.795-1.574 2.164-2.722-.951.555-2.005.959-3.127 1.184-.943-1.003-2.288-1.638-3.791-1.638-3.649 0-6.612 2.956-6.612 6.602 0 .518.058 1.021.166 1.505-5.514-.278-10.39-2.923-13.682-6.918-.571.986-.895 2.13-.895 3.332 0 2.29.983 4.305 2.502 5.484-.91-.029-1.76-.28-2.502-.69-.005.023-.005.045-.005.068 0 3.18 2.274 5.835 5.28 6.447-.554.152-1.138.232-1.745.232-.428 0-.846-.04-1.25-.116.839 2.628 3.277 4.54 6.166 4.591-2.251 1.757-5.077 2.809-8.158 2.809-.53 0-1.054-.031-1.564-.092 2.905 1.865 6.31 2.949 9.981 2.949 11.964 0 18.441-9.92 18.441-18.441 0-.281-.006-.562-.015-.841.97-.69 1.815-1.55 2.479-2.523" /></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Placeholder - NEW DESIGN with Skill Badges Overlay -->
+                <div class="md:w-1/2 flex justify-center md:justify-end order-1 md:order-2">
+                    <!-- Wrapper container to allow overflow on badges. -->
+                    <div class="relative w-full max-w-lg flex justify-center md:justify-end">
+                    
+                        <!-- Image Container - Taller aspect ratio and rounded -->
+                        <div class="relative w-64 h-80 sm:w-80 sm:h-[400px] lg:w-[450px] lg:h-[550px] rounded-2xl shadow-2xl">
+                            
+                            <!-- 
+                                ACTION REQUIRED: 
+                                Replace the 'https://placehold.co...' URL below with the direct link to your personal photo. 
+                                Use a high-resolution, cropped image for the best result.
+                            -->
+                            <img 
+                                src="{% static 'images/newimg.png' %}" 
+                                alt="Aavas Profile Photo with Skills Overlay" 
+                                class="w-full h-full object-cover rounded-2xl"
+                                onerror="this.onerror=null; this.src='https://placehold.co/450x550/1e293b/ffffff?text=Insert+Your+Photo+Here';"
+                            >
+                            
+                            <!-- Skill Badges Overlay (Creative, Strategic, Results-Driven) -->
+                            
+                            <!-- Creative Badge (Top Left) -->
+                            <div class="absolute top-8 left-[-40px] p-2 pr-4 flex items-center bg-text-light text-dark-bg rounded-full shadow-lg transform rotate-[-3deg] border border-slate-200 hover:scale-105 transition duration-300 z-10">
+                                <!-- Checkmark Icon -->
+                                <svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="font-semibold text-sm">Creative</span>
+                            </div>
+
+                            <!-- Strategic Badge (Middle Right) -->
+                            <div class="absolute top-1/4 right-[-50px] p-2 pr-4 flex items-center bg-text-light text-dark-bg rounded-full shadow-lg transform rotate-[4deg] border border-slate-200 hover:scale-105 transition duration-300 z-10">
+                                <!-- Flash Icon -->
+                                <svg class="w-5 h-5 text-yellow-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                                <span class="font-semibold text-sm">Strategic</span>
+                            </div>
+
+                            <!-- Results-Driven Badge (Bottom Center) -->
+                            <div class="absolute bottom-16 left-1/2 transform -translate-x-1/2 p-3 pr-5 flex items-center bg-text-light text-dark-bg rounded-full shadow-xl border border-slate-200 hover:scale-105 transition duration-300 z-10">
+                                <!-- Target Icon (Composite) -->
+                                <svg class="w-5 h-5 text-red-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 22s-2.5-4-2.5-10c0-3.314 2.239-6 5-6s5 2.686 5 6c0 6-2.5 10-2.5 10"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 22a10 10 0 100-20 10 10 0 000 20z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 17a5 5 0 100-10 5 5 0 000 10z"></path></svg>
+                                <span class="font-semibold text-sm">Results-Driven</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+</main>
+ 
+  <!-- ========== FOOTER ========== -->
+   {% endblock%}
+ 
